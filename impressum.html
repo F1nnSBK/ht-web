@@ -3,130 +3,78 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0A0A0C">
 <title>Impressum – Hertsch Technologies</title>
-<link rel="icon" type="image/png" href="favicon.png">
-
-<style>
-@font-face {
-    font-family: "HertschSerif";
-    src: url("fonts/PlayfairDisplay-Regular.woff2") format("woff2");
-    font-weight: 400;
-}
-
-@font-face {
-    font-family: "HertschSans";
-    src: url("fonts/Inter-Light.woff2") format("woff2");
-    font-weight: 300;
-}
-
-body {
-    margin: 0;
-    background: #F9F7F2;
-    color: #111;
-    font-family: "HertschSans", sans-serif;
-    line-height: 1.8;
-}
-
-.wrapper {
-    max-width: 620px;
-    margin: 120px auto;
-    padding: 0 30px;
-    animation: fade 1.4s ease forwards;
-    opacity: 0;
-}
-
-h1 {
-    font-family: "HertschSerif", serif;
-    font-size: 2.4rem;
-    font-weight: 400;
-    margin-bottom: 60px;
-    letter-spacing: -0.02em;
-}
-
-.section {
-    margin-bottom: 40px;
-}
-
-.label {
-    text-transform: uppercase;
-    letter-spacing: 0.4em;
-    font-size: 0.65rem;
-    color: #777;
-    margin-bottom: 12px;
-}
-
-a {
-    text-decoration: none;
-    color: #000;
-    transition: 0.3s ease;
-}
-
-a:hover {
-    opacity: 0.6;
-}
-
-.back {
-    margin-top: 80px;
-    font-size: 0.65rem;
-    letter-spacing: 0.4em;
-    text-transform: uppercase;
-}
-
-@keyframes fade {
-    to { opacity: 1; }
-}
-</style>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
 </head>
 
-<body>
+<body class="page-legal">
 
-<div class="wrapper">
+<header class="legal-header">
+    <div class="legal-header-inner">
+        <a href="index.html" class="legal-brand" aria-label="Hertsch Technologies Startseite">
+            <img src="logo-dark.svg" alt="Hertsch Technologies" width="794" height="167">
+        </a>
+        <a href="index.html" class="legal-nav-back">Zurück</a>
+    </div>
+</header>
 
-<h1>Impressum</h1>
+<main class="legal-main">
+    <h1 class="legal-title">Impressum</h1>
+    <div class="legal-title-bar" aria-hidden="true"></div>
 
-<div class="section">
-    <div class="label">Unternehmen</div>
-    Hertsch Technologies UG (haftungsbeschränkt)<br>
-    Geschäftsführer: Finn Hertsch
-</div>
+    <section class="legal-section">
+        <div class="legal-label">Unternehmen</div>
+        Hertsch Technologies UG (haftungsbeschränkt)<br>
+        Geschäftsführer: Finn Hertsch
+    </section>
 
-<div class="section">
-    <div class="label">Anschrift</div>
-    Prof.-Alois-Knöpfler Weg 8<br>
-    88239 Wangen im Allgäu<br>
-    Deutschland
-</div>
+    <section class="legal-section">
+        <div class="legal-label">Anschrift</div>
+        Prof.-Alois-Knöpfler Weg 8<br>
+        88239 Wangen im Allgäu<br>
+        Deutschland
+    </section>
 
-<div class="section">
-    <div class="label">Kontakt</div>
-    E-Mail: <a href="mailto:info@hertsch-technologies.de">info@hertsch-technologies.de</a>
-</div>
+    <section class="legal-section">
+        <div class="legal-label">Kontakt</div>
+        E-Mail: <a href="mailto:info@hertsch-technologies.de">info@hertsch-technologies.de</a><br>
+        Mobil.: <a href="tel:+491799374616">0179 9374616</a>
+    </section>
 
-<div class="section">
-    <div class="label">Registereintrag</div>
-    Eintragung im Handelsregister.<br>
-    Registergericht: Amtsgericht Ulm<br>
-    Registernummer: HRB 751450
-</div>
+    <section class="legal-section">
+        <div class="legal-label">Registereintrag</div>
+        Eintragung im Handelsregister.<br>
+        Registergericht: Amtsgericht Ulm<br>
+        Registernummer: HRB 751450
+    </section>
 
-<div class="section">
-    <div class="label">Umsatzsteuer-ID</div>
-    Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:<br>
-    USt-IdNr.: DE461569002
-</div>
+    <section class="legal-section">
+        <div class="legal-label">Umsatzsteuer-ID</div>
+        Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:<br>
+        USt-IdNr.: DE461569002
+    </section>
 
-<div class="section">
-    <div class="label">Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</div>
-    Finn Hertsch<br>
-    Prof.-Alois-Knöpfler Weg 8<br>
-    88239 Wangen im Allgäu
-</div>
+    <section class="legal-section">
+        <div class="legal-label">Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</div>
+        Finn Hertsch<br>
+        Prof.-Alois-Knöpfler Weg 8<br>
+        88239 Wangen im Allgäu
+    </section>
+</main>
 
-<div class="back">
-    <a href="index.html">Zurück</a>
-</div>
-
-</div>
+<footer class="legal-footer">
+    <div class="legal-footer-inner">
+        <a href="index.html">Startseite</a>
+        <div class="legal-footer-links">
+            <a href="datenschutz.html">Datenschutz</a>
+        </div>
+    </div>
+</footer>
 
 </body>
 </html>

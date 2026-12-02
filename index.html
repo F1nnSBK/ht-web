@@ -3,222 +3,100 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0A0A0C">
+<meta name="description" content="Hertsch Technologies – Mathematische Systemüberwachung und strategische KI-Entwicklung.">
+<meta property="og:title" content="Hertsch Technologies">
+<meta property="og:description" content="Mathematische Systemüberwachung · Strategische KI-Entwicklung">
+<meta property="og:type" content="website">
+<meta property="og:image" content="og-banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="og-banner.png">
 <title>Hertsch Technologies</title>
-<link rel="icon" type="image/png" href="favicon.png">
-
-<style>
-/* Typografie für den exklusiven Vibe. 
-   Ned g'schimpft isch g'lobt g'nug. 
-*/
-@font-face {
-    font-family: "HertschSerif";
-    src: url("fonts/PlayfairDisplay-Regular.woff2") format("woff2");
-    font-weight: 400;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: "HertschSans";
-    src: url("fonts/Inter-Light.woff2") format("woff2");
-    font-weight: 300;
-    font-style: normal;
-}
-
-body {
-    margin: 0;
-    background: #F9F7F2; /* Ein dezentes Cremeweiß, wie a guate Spätzlesoß */
-    min-height: 100dvh; 
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    color: #111;
-    overflow-x: hidden;
-    position: relative;
-}
-
-/* ASCII-Vektor-Logik:
-   E[R_t | A_t] = θ * x_t 
-   Matrizen-Vibe für das Layout.
-*/
-.wrapper {
-    flex: 1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-    z-index: 1;
-}
-
-.logo-container {
-    text-align: center;
-    cursor: pointer;
-    transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
-    padding: 20px;
-}
-
-.logo-container.blur-active {
-    /* Wenn d'Leit klicket, wird's g'scheit */
-    filter: blur(8px);
-    transform: scale(0.98);
-    opacity: 0.3;
-}
-
-h1 {
-    font-family: "HertschSerif", serif;
-    font-size: clamp(3rem, 12vw, 8rem);
-    font-weight: 600;
-    margin: 0;
-    letter-spacing: -0.02em;
-}
-
-.sub {
-    font-family: "HertschSans", sans-serif;
-    font-size: 0.6rem;
-    text-transform: uppercase;
-    letter-spacing: 2.25em;
-    color: #666;
-    margin-top: 10px;
-    white-space: nowrap;
-}
-
-@media (max-width: 600px) {
-    .sub {
-        letter-spacing: 1.2em;
-        font-size: 0.5rem;
-    }
-}
-
-/* Das Overlay: 
-   Hier kommt die Magie.
-*/
-.overlay-container {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    background: rgba(249, 247, 242, 0.85);
-    backdrop-filter: blur(3px);
-    opacity: 0;
-    visibility: hidden;
-    transition: all 0.6s ease-in-out;
-    z-index: 10;
-    pointer-events: none;
-}
-
-.overlay-container.show {
-    opacity: 1;
-    visibility: visible;
-    pointer-events: all;
-}
-
-.overlay-content {
-    text-align: center;
-    font-family: "HertschSans", sans-serif;
-    padding: 0 30px;
-}
-
-.overlay-line {
-    font-size: clamp(0.6rem, 3vw, 0.9rem);
-    letter-spacing: 0.3em;
-    text-transform: uppercase;
-    color: #111;
-    margin-bottom: 15px;
-    display: block;
-}
-
-.overlay-tech {
-    font-size: clamp(0.5rem, 2.5vw, 0.7rem);
-    letter-spacing: 0.2em;
-    color: #888;
-    margin-top: 30px;
-    display: block;
-    text-transform: uppercase;
-}
-
-footer {
-    width: 100%;
-    text-align: center;
-    font-family: "HertschSans", sans-serif;
-    letter-spacing: 0.4em;
-    text-transform: uppercase;
-    padding-bottom: 40px; 
-    margin-top: 20px;
-    z-index: 5;
-}
-
-footer a {
-    color: #888;
-    text-decoration: none;
-    margin: 0 10px;
-    font-size: 0.5rem;
-    transition: 0.3s ease;
-}
-
-@media (max-width: 400px) {
-    footer {
-        display: flex;
-        flex-direction: column;
-        gap: 15px;
-        padding-bottom: 60px;
-    }
-}
-
-footer a:hover { color: #000; }
-
-</style>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
 </head>
 
-<body>
+<body class="page-home">
 
-<div class="wrapper">
-    <div class="logo-container" id="logoTrigger">
-        <h1>Hertsch</h1>
-        <div class="sub">Technologies</div>
+<div class="page-frame" aria-hidden="true"></div>
+
+<main class="stage">
+    <button
+        type="button"
+        class="brand-trigger"
+        id="logoTrigger"
+        aria-expanded="false"
+        aria-controls="overlay"
+        aria-label="Hertsch Technologies – Informationen einblenden"
+    >
+        <img
+            src="logo-dark.svg"
+            alt="Hertsch Technologies"
+            class="brand-wordmark"
+            width="794"
+            height="167"
+            decoding="sync"
+            fetchpriority="high"
+        >
+        <span class="brand-cue" aria-hidden="true">
+            <span class="brand-cue-dot"></span>
+            <span>Profil</span>
+        </span>
+    </button>
+</main>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="Unternehmensprofil" aria-hidden="true">
+    <div class="overlay-panel">
+        <div class="overlay-accent" aria-hidden="true"></div>
+        <span class="overlay-line">Mathematische Systemüberwachung</span>
+        <span class="overlay-line">Strategische KI-Entwicklung</span>
+        <div class="overlay-divider" aria-hidden="true"></div>
+        <span class="overlay-meta">Adaptive Algorithmen · Monitoring · Tech-Boutique</span>
+        <button type="button" class="overlay-close" id="overlayClose">Schließen</button>
     </div>
 </div>
 
-<div class="overlay-container" id="overlay">
-    <div class="overlay-content">
-        <span class="overlay-line">Mathematische Systemüberwachung</span>
-        <span class="overlay-line">Strategische KI-Entwicklung</span>
-        
-        <span class="overlay-tech">
-            Adaptive Algorithmen · Monitoring · Tech-Boutique
-        </span>
-        
-        </div>
-</div>
-
-<footer>
+<footer class="site-footer">
     <a href="impressum.html">Impressum</a>
     <a href="datenschutz.html">Datenschutz</a>
 </footer>
 
 <script>
-    /* Interaktions-Logik: 
-       Wer klickt, der sieht, was dahinter steckt. 
-       A bissle Schwoba-Power.
-    */
-    const trigger = document.getElementById('logoTrigger');
-    const overlay = document.getElementById('overlay');
+(() => {
+    const trigger = document.getElementById("logoTrigger");
+    const overlay = document.getElementById("overlay");
+    const closeButton = document.getElementById("overlayClose");
 
-    trigger.addEventListener('click', () => {
-        // Overlay aufmacha
-        overlay.classList.add('show');
-        trigger.classList.add('blur-active');
-        console.log("Käpsele-Modus aktiviert. System läuft stabil.");
-    });
+    const openOverlay = () => {
+        overlay.classList.add("is-visible");
+        overlay.setAttribute("aria-hidden", "false");
+        trigger.classList.add("is-blurred");
+        trigger.setAttribute("aria-expanded", "true");
+        closeButton.focus();
+    };
 
-    overlay.addEventListener('click', () => {
-        // Und wieder zuamacha
-        overlay.classList.remove('show');
-        trigger.classList.remove('blur-active');
+    const closeOverlay = () => {
+        if (!overlay.classList.contains("is-visible")) return;
+        overlay.classList.remove("is-visible");
+        overlay.setAttribute("aria-hidden", "true");
+        trigger.classList.remove("is-blurred");
+        trigger.setAttribute("aria-expanded", "false");
+        trigger.focus();
+    };
+
+    trigger.addEventListener("click", openOverlay);
+    closeButton.addEventListener("click", (event) => {
+        event.stopPropagation();
+        closeOverlay();
     });
+    overlay.addEventListener("click", closeOverlay);
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") closeOverlay();
+    });
+})();
 </script>
 
 </body>

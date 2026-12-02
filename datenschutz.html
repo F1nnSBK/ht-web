@@ -3,131 +3,78 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0A0A0C">
 <title>Datenschutz – Hertsch Technologies</title>
-<link rel="icon" type="image/png" href="favicon.png">
-
-<style>
-@font-face {
-    font-family: "HertschSerif";
-    src: url("fonts/PlayfairDisplay-Regular.woff2") format("woff2");
-    font-weight: 400;
-}
-
-@font-face {
-    font-family: "HertschSans";
-    src: url("fonts/Inter-Light.woff2") format("woff2");
-    font-weight: 300;
-}
-
-body {
-    margin: 0;
-    background: #F9F7F2;
-    color: #111;
-    font-family: "HertschSans", sans-serif;
-    line-height: 1.9;
-}
-
-.wrapper {
-    max-width: 700px;
-    margin: 120px auto;
-    padding: 0 30px;
-    animation: fade 1.4s ease forwards;
-    opacity: 0;
-}
-
-h1 {
-    font-family: "HertschSerif", serif;
-    font-size: 2.4rem;
-    font-weight: 400;
-    margin-bottom: 60px;
-    letter-spacing: -0.02em;
-}
-
-.section {
-    margin-bottom: 50px;
-}
-
-.label {
-    text-transform: uppercase;
-    letter-spacing: 0.4em;
-    font-size: 0.65rem;
-    color: #777;
-    margin-bottom: 15px;
-}
-
-a {
-    text-decoration: none;
-    color: #000;
-    transition: 0.3s ease;
-}
-
-a:hover {
-    opacity: 0.6;
-}
-
-.back {
-    margin-top: 80px;
-    font-size: 0.65rem;
-    letter-spacing: 0.4em;
-    text-transform: uppercase;
-}
-
-@keyframes fade {
-    to { opacity: 1; }
-}
-</style>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
 </head>
 
-<body>
+<body class="page-legal">
 
-<div class="wrapper">
+<header class="legal-header">
+    <div class="legal-header-inner">
+        <a href="index.html" class="legal-brand" aria-label="Hertsch Technologies Startseite">
+            <img src="logo-dark.svg" alt="Hertsch Technologies" width="794" height="167">
+        </a>
+        <a href="index.html" class="legal-nav-back">Zurück</a>
+    </div>
+</header>
 
-<h1>Datenschutzerklärung</h1>
+<main class="legal-main">
+    <h1 class="legal-title">Datenschutzerklärung</h1>
+    <div class="legal-title-bar" aria-hidden="true"></div>
 
-<div class="section">
-Diese Website dient ausschließlich der Unternehmensdarstellung.
-</div>
+    <p class="legal-lead">
+        Diese Website dient ausschließlich der Unternehmensdarstellung.
+    </p>
 
-<div class="section">
-    <div class="label">Verantwortlicher</div>
-    Hertsch Technologies UG (haftungsbeschränkt)<br>
-    Finn Hertsch<br>
-    Prof.-Alois-Knöpfler Weg 8<br>
-    88239 Wangen im Allgäu<br>
-    Deutschland<br>
-    E-Mail: <a href="mailto:info@hertsch-technologies.de">info@hertsch-technologies.de</a>
-</div>
+    <section class="legal-section">
+        <div class="legal-label">Verantwortlicher</div>
+        Hertsch Technologies UG (haftungsbeschränkt)<br>
+        Finn Hertsch<br>
+        Prof.-Alois-Knöpfler Weg 8<br>
+        88239 Wangen im Allgäu<br>
+        Deutschland<br>
+        E-Mail: <a href="mailto:info@hertsch-technologies.de">info@hertsch-technologies.de</a>
+    </section>
 
-<div class="section">
-    <div class="label">Hosting</div>
-    Beim Aufruf dieser Website werden durch den Hosting-Anbieter automatisch
-    Server-Logfiles erhoben (IP-Adresse, Datum, Uhrzeit, Browsertyp).
-    Diese Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO
-    zur technischen Bereitstellung der Website.
-</div>
+    <section class="legal-section">
+        <div class="legal-label">Hosting</div>
+        Beim Aufruf dieser Website werden durch den Hosting-Anbieter automatisch
+        Server-Logfiles erhoben (IP-Adresse, Datum, Uhrzeit, Browsertyp).
+        Diese Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO
+        zur technischen Bereitstellung der Website.
+    </section>
 
-<div class="section">
-    <div class="label">Cookies</div>
-    Diese Website verwendet keine Cookies.
-</div>
+    <section class="legal-section">
+        <div class="legal-label">Cookies</div>
+        Diese Website verwendet keine Cookies.
+    </section>
 
-<div class="section">
-    <div class="label">Externe Dienste</div>
-    Es werden keine Analyse-, Tracking- oder Drittanbieter-Dienste eingesetzt.
-</div>
+    <section class="legal-section">
+        <div class="legal-label">Externe Dienste</div>
+        Es werden keine Analyse-, Tracking- oder Drittanbieter-Dienste eingesetzt.
+    </section>
 
-<div class="section">
-    <div class="label">Ihre Rechte</div>
-    Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung
-    der Verarbeitung sowie auf Datenübertragbarkeit gemäß DSGVO.
-    Zudem besteht ein Beschwerderecht bei einer Datenschutzaufsichtsbehörde.
-</div>
+    <section class="legal-section">
+        <div class="legal-label">Ihre Rechte</div>
+        Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung
+        der Verarbeitung sowie auf Datenübertragbarkeit gemäß DSGVO.
+        Zudem besteht ein Beschwerderecht bei einer Datenschutzaufsichtsbehörde.
+    </section>
+</main>
 
-<div class="back">
-    <a href="index.html">Zurück</a>
-</div>
-
-</div>
+<footer class="legal-footer">
+    <div class="legal-footer-inner">
+        <a href="index.html">Startseite</a>
+        <div class="legal-footer-links">
+            <a href="impressum.html">Impressum</a>
+        </div>
+    </div>
+</footer>
 
 </body>
 </html>
